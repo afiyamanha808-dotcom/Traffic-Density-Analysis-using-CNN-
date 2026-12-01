@@ -1,0 +1,30 @@
+.table-action-link { display: inline-flex; align-items: center; gap: 5px; color: #2679ad; font-size: 9px; text-decoration: none; white-space: nowrap; }
+.table-action-link:hover { color: #155e8d; text-decoration: underline; }
+.records-grid { display: grid; grid-template-columns: minmax(250px,.65fr) minmax(0,1.35fr); gap: 13px; align-items: start; }
+.user-search { display: flex; gap: 7px; margin-bottom: 12px; }
+.user-search input { min-width: 0; flex: 1; min-height: 34px; padding: 7px 9px; border: 1px solid #d5dfe8; border-radius: 3px; font: inherit; font-size: 10px; }
+.delete-action { border-color: #efcaca; color: #ad4444; }
+.delete-action:hover { border-color: #d78c8c; color: #a33434; }
+.feedback-form { max-width: 680px; }
+.complaint-list { display: grid; gap: 9px; }
+.complaint-item { padding: 12px; border: 1px solid #e3eaf0; background: #fff; }
+.complaint-head { display: flex; justify-content: space-between; gap: 12px; align-items: center; }
+.complaint-head strong { color: #304b64; font-size: 10px; text-transform: capitalize; }
+.complaint-head > div > span { color: #8594a2; font-size: 8px; }
+.complaint-item > p { margin: 10px 0; color: #536a7e; font-size: 10px; line-height: 1.6; white-space: pre-wrap; }
+.complaint-admin-controls { display: grid; grid-template-columns: 130px minmax(0,1fr) max-content; gap: 7px; }
+.complaint-admin-controls input, .complaint-admin-controls select { min-width: 0; min-height: 32px; padding: 6px 8px; border: 1px solid #d5dfe8; border-radius: 3px; color: #38536a; font: inherit; font-size: 9px; }
+.complaint-reply { padding: 9px; border-left: 2px solid #3e91be; background: #f1f8fc; color: #4c657a; font-size: 9px; }
+.complaint-reply strong { color: #2e688e; }
+.complaint-reply p { margin: 4px 0 0; }
+.settings-readout { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 1px; background: #e5ecf1; }
+.settings-readout > div { min-width: 0; display: grid; gap: 6px; padding: 12px; background: #fff; }
+.settings-readout span { color: #7d8f9f; font-size: 8px; }
+.settings-readout strong { overflow-wrap: anywhere; color: #324c64; font-size: 10px; }
+.supported-category-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1px; background: #e5ecf1; }
+.supported-category-grid > div { display: grid; gap: 6px; padding: 12px; background: #fff; }
+.supported-category-grid strong { color: #334d64; font-size: 10px; }
+.supported-category-grid span { color: #788b9e; font-size: 9px; }
+
+@media (max-width: 1050px) { .records-grid { grid-template-columns: minmax(0,1fr); } .settings-readout { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 650px) { .complaint-admin-controls { grid-template-columns: minmax(0,1fr); } .supported-category-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }

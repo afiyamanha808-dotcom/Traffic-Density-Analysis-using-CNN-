@@ -1,0 +1,29 @@
+.upload-layout { display: grid; grid-template-columns: minmax(0,1.35fr) minmax(230px,.65fr); gap: 14px; align-items: start; }
+.upload-panel { margin-bottom: 15px; }
+.upload-drop-area { min-height: 145px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 18px; border: 1px dashed #91afc6; background: #f7fbfd; color: #638097; cursor: pointer; }
+.upload-drop-area.has-file { border-color: #399875; background: #f4fbf8; }
+.upload-drop-area > svg { color: #287fb7; font-size: 23px; }
+.upload-drop-area strong { max-width: 100%; overflow-wrap: anywhere; color: #2c475e; font-size: 11px; }
+.upload-drop-area span { color: #8394a3; font-size: 9px; }
+.upload-drop-area input { display: none; }
+.upload-drop-area .secondary-button { margin-top: 5px; }
+.admin-upload-preview { width: 100%; max-height: 320px; margin: 12px 0; background: #101923; object-fit: contain; }
+.upload-form-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.upload-guidance h2 { margin: 0 0 9px; color: #2b465e; font-size: 12px; }
+.upload-guidance > p { margin: 0 0 15px; color: #708397; font-size: 10px; line-height: 1.7; }
+.upload-model-state { display: grid; gap: 5px; margin-top: 15px; padding-top: 13px; border-top: 1px solid #e6edf2; }
+.upload-model-state span, .upload-model-state small { color: #7d8f9f; font-size: 9px; }
+.upload-model-state strong { color: #344e66; font-size: 10px; }
+.upload-progress { display: grid; gap: 8px; padding: 10px 0; }
+.upload-progress > div:first-child { display: flex; justify-content: space-between; gap: 10px; color: #5b7186; font-size: 10px; }
+.upload-progress strong { color: #286f9e; }
+.upload-progress-track { height: 6px; overflow: hidden; background: #e4edf3; }
+.upload-progress-track span { display: block; height: 100%; background: #287fb7; transition: width .2s ease; }
+.live-detection-preview { display: grid; gap: 7px; padding: 11px; border: 1px solid #dfe8ef; background: #fff; }
+.live-detection-preview > strong { color: #355069; font-size: 10px; }
+.live-detection-preview > span { color: #8494a2; font-size: 8px; }
+.live-detection-preview > div { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 5px 12px; }
+.live-detection-preview > div > div { display: flex; justify-content: space-between; gap: 8px; padding: 6px 0; border-bottom: 1px solid #edf1f4; color: #677e92; font-size: 9px; }
+.live-detection-preview b { color: #2f4d65; font-size: 9px; }
+
+@media (max-width: 900px) { .upload-layout { grid-template-columns: minmax(0,1fr); } }

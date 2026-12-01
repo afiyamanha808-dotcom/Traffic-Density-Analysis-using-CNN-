@@ -1,0 +1,141 @@
+.report-page {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.report-header {
+  margin-bottom: 30px;
+}
+
+.report-title {
+  font-size: 28px;
+  font-weight: 800;
+  color: #f1f5f9;
+  margin-bottom: 4px;
+}
+
+.report-subtitle {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.report-empty {
+  background: rgba(17, 22, 64, 0.5);
+  border: 1px dashed rgba(59, 130, 246, 0.2);
+  border-radius: 16px;
+  padding: 60px 20px;
+  text-align: center;
+  color: #64748b;
+}
+
+.report-card {
+  background: rgba(17, 22, 64, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(59, 130, 246, 0.12);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+.report-section-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #e2e8f0;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(59, 130, 246, 0.1);
+}
+
+.report-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.report-table th,
+.report-table td {
+  padding: 10px 16px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.report-table th {
+  color: #94a3b8;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0;
+  border-bottom: 1px solid rgba(59, 130, 246, 0.1);
+}
+
+.report-table td {
+  color: #cbd5e1;
+  border-bottom: 1px solid rgba(30, 42, 90, 0.4);
+}
+
+.report-table tr:last-child td {
+  border-bottom: none;
+}
+
+.total-row td {
+  color: #3b82f6 !important;
+  border-top: 2px solid rgba(59, 130, 246, 0.2);
+}
+
+.report-download-section {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.btn-download {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 32px;
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-download:hover {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(59, 130, 246, 0.3);
+}
+
+.report-page { max-width: 1100px; }
+.report-title { margin-top: 5px; font-family: 'Space Grotesk', 'IBM Plex Sans', sans-serif; font-size: 30px; font-weight: 600; }
+.report-subtitle { color: var(--text-muted); }
+.report-card { border: 1px solid var(--line); border-radius: 6px; background: var(--surface); backdrop-filter: none; }
+.report-section-title { color: var(--text-strong); }
+.report-table th { letter-spacing: 0; }
+.report-table td { border-color: var(--line); }
+.report-empty { display: flex; flex-direction: column; align-items: center; gap: 10px; border-color: var(--line); border-radius: 5px; color: var(--text-muted); }
+.report-empty svg { color: var(--blue-bright); font-size: 22px; }
+.report-download-section { justify-content: flex-start; gap: 10px; margin: 22px 0 34px; }
+.btn-download { border-radius: 4px; background: var(--blue); text-decoration: none; font-size: 12px; }
+.btn-download:hover { background: #3487e5; box-shadow: none; }
+.secondary-download { border: 1px solid var(--line); background: transparent; color: var(--text-strong); }
+.secondary-download:hover { border-color: var(--blue); background: rgba(40, 116, 204, 0.1); }
+.report-history { margin-top: 34px; }
+.report-history .report-section-title { margin-bottom: 0; }
+.report-history-name { max-width: min(45vw, 360px); overflow: hidden; border: 0; background: none; color: var(--text-strong); font: inherit; text-align: left; text-overflow: ellipsis; white-space: nowrap; cursor: pointer; }
+.report-history-name:hover { color: var(--blue-bright); }
+.report-history-actions { display: flex; gap: 12px; }
+.report-history-actions a { color: var(--blue-bright); font-size: 11px; text-decoration: none; }
+.report-history-actions a:hover { color: var(--cyan); }
+
+@media (max-width: 560px) {
+  .report-download-section { flex-wrap: wrap; }
+  .btn-download { flex: 1; justify-content: center; padding: 12px 10px; }
+  .report-card { padding: 16px; overflow-x: auto; }
+  .report-table th,
+  .report-table td { padding: 9px 10px; }
+}

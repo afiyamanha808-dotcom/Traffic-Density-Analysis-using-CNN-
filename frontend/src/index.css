@@ -1,0 +1,50 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --page: #09121e;
+  --sidebar: #0c1928;
+  --surface: #101f30;
+  --surface-raised: #14263a;
+  --line: rgba(135, 164, 194, 0.16);
+  --text-strong: #edf4fb;
+  --text-muted: #91a4b9;
+  --blue: #2874cc;
+  --blue-bright: #62a9ff;
+  --cyan: #54c4d5;
+  --green: #49c99a;
+  --amber: #e8ab4b;
+  --red: #e76767;
+}
+
+body {
+  font-family: 'IBM Plex Sans', 'Segoe UI', sans-serif;
+  background-color: var(--page);
+  background-image: linear-gradient(rgba(99, 139, 179, 0.025) 1px, transparent 1px), linear-gradient(90deg, rgba(99, 139, 179, 0.025) 1px, transparent 1px);
+  background-size: 34px 34px;
+  color: var(--text-strong);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--page);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #30455b;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--blue);
+}

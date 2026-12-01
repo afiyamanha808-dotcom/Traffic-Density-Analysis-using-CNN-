@@ -1,0 +1,125 @@
+.charts-section {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.charts-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.chart-card {
+  background: rgba(17, 22, 64, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(59, 130, 246, 0.12);
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.chart-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #e2e8f0;
+  margin-bottom: 20px;
+}
+
+.chart-container {
+  position: relative;
+}
+
+.doughnut-wrap {
+  height: 300px;
+}
+
+.bar-wrap {
+  height: 300px;
+}
+
+/* Percentage breakdown table */
+.percentage-card {
+  width: 100%;
+}
+
+.percentage-table {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.percentage-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.pct-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 140px;
+  font-size: 14px;
+  color: #cbd5e1;
+}
+
+.pct-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.pct-bar-wrap {
+  flex: 1;
+  height: 8px;
+  background: rgba(30, 42, 90, 0.6);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.pct-bar-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.6s ease;
+}
+
+.pct-value {
+  min-width: 90px;
+  text-align: right;
+  font-size: 13px;
+  font-weight: 600;
+  color: #94a3b8;
+}
+
+@media (max-width: 900px) {
+  .charts-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 550px) {
+  .pct-label {
+    min-width: 100px;
+    font-size: 12px;
+  }
+
+  .pct-value {
+    min-width: 70px;
+    font-size: 12px;
+  }
+}
+
+.chart-card {
+  border-color: var(--line);
+  border-radius: 6px;
+  background: var(--surface);
+  backdrop-filter: none;
+}
+
+.chart-title { color: var(--text-strong); font-size: 14px; }
+.pct-label { color: #c1ccda; }
+.pct-bar-wrap { background: #1b2b3d; border-radius: 0; }
+.pct-bar-fill { border-radius: 0; }
+.pct-value { color: var(--text-muted); }

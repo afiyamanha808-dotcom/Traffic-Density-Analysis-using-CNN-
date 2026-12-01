@@ -1,0 +1,15 @@
+node_modules/
+venv/
+venv310/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+uploads/
+*.mp4
+*.avi
+*.pt
+dist/
+build/
